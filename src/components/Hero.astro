@@ -56,6 +56,12 @@ const chainD = `M428 138 L${beads.map((b) => `${b.x} ${b.y}`).join(' L')}`;
         <span class="hero__line hero__line--accent">{d.taglineLines[1]}</span>
       </h1>
       <p class="hero__lede">{h.lede}</p>
+      <div class="sticker" aria-label={`${h.sticker.lead} ${h.sticker.punch} (${h.sticker.note})`}>
+        <span class="sticker__lead" aria-hidden="true">{h.sticker.lead}</span>
+        <span class="sticker__punch" aria-hidden="true">{h.sticker.punch}</span>
+        <span class="sticker__note" aria-hidden="true">{h.sticker.note}</span>
+      </div>
+
       <div class="btn-row">
         <CTAButton href={href('science', lang)} variant="light">{d.common.exploreScience}</CTAButton>
         <CTAButton href={href('contact', lang)} variant="ghost-light">{d.common.partner}</CTAButton>
@@ -320,6 +326,60 @@ const chainD = `M428 138 L${beads.map((b) => `${b.x} ${b.y}`).join(' L')}`;
   .hero__lede { font-size: var(--fs-md); color: #c9cff2; max-width: 52ch; line-height: 1.6; }
 
   .hero__visual { margin: 0; position: relative; }
+
+  /* Sticker: original typographic badge — no film still, no studio artwork. */
+  /* Die-cut vinyl sticker: white cut-line, ink keyline, soft lift off the page. */
+  .sticker {
+    position: relative; z-index: 2;
+    justify-self: start; margin: -4px 0 0 2px;
+    display: grid; justify-items: center; gap: 3px;
+    padding: 13px 24px 11px;
+    border-radius: 16px;
+    transform: rotate(-2.2deg);
+    background: linear-gradient(145deg, #fff6fe 0%, #ffe9fc 46%, #ece2ff 100%);
+    border: 5px solid #fff;
+    box-shadow:
+      0 0 0 2px #10142c,
+      0 10px 22px rgba(10, 8, 40, 0.45),
+      0 22px 54px rgba(192, 46, 253, 0.3);
+    text-align: center; max-width: min(86vw, 336px);
+  }
+  /* gloss across the face */
+  .sticker::before {
+    content: ''; position: absolute; inset: 0; border-radius: 11px; pointer-events: none;
+    background: linear-gradient(118deg, rgba(255, 255, 255, 0.88) 0%, rgba(255, 255, 255, 0) 42%);
+  }
+  /* peeled corner */
+  .sticker::after {
+    content: ''; position: absolute; right: -3px; bottom: -3px;
+    width: 26px; height: 26px; pointer-events: none;
+    background: linear-gradient(315deg, #ffffff 0%, #f0e6fb 52%, #cfc2e6 100%);
+    clip-path: polygon(100% 0, 100% 100%, 0 100%);
+    border-bottom-right-radius: 13px;
+    box-shadow: -3px -3px 7px rgba(10, 8, 40, 0.28);
+  }
+  .sticker__lead {
+    font-family: var(--font-mono); font-size: clamp(0.56rem, 1.1vw, 0.66rem);
+    letter-spacing: 0.17em; text-transform: uppercase; color: #6b3496;
+  }
+  .sticker__punch {
+    font-weight: 820; letter-spacing: -0.028em; line-height: 0.98;
+    font-size: clamp(1.14rem, 2.5vw, 1.62rem); text-transform: uppercase;
+    background: linear-gradient(92deg, #2f5cf0 0%, #9b1ff0 52%, #e04fd8 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .sticker__note {
+    font-family: var(--font-mono); font-size: clamp(0.5rem, 0.95vw, 0.58rem);
+    letter-spacing: 0.1em; color: #7c6a95; font-style: italic;
+  }
+  @media (max-width: 999px) { .sticker { transform: rotate(-1.6deg); } }
+  @media (prefers-reduced-motion: no-preference) {
+    .sticker { animation: sticker-in 0.7s var(--ease) 0.5s both; }
+    @keyframes sticker-in {
+      from { opacity: 0; transform: rotate(-11deg) scale(0.84); }
+      to { opacity: 1; transform: rotate(-2.2deg) scale(1); }
+    }
+  }
   .mol { width: 100%; height: auto; overflow: visible; --glow: 0.35; --flow: 0.2; }
   .mol__glow { opacity: var(--glow); transition: opacity 0.2s linear; }
   .mol__ribosome { filter: drop-shadow(0 0 22px rgba(140, 120, 255, calc(var(--glow) * 0.8))); }

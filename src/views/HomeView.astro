@@ -43,6 +43,7 @@ const outerDots = [0, 1, 2, 3].map((i) => { const a = (i * Math.PI * 2) / 4 + 1.
       <SectionHeading index={h.brake.index} kicker={h.brake.kicker} title={h.brake.title} id="s02">
         <p class="lede" data-reveal data-reveal-delay="1">{h.brake.intro}</p>
       </SectionHeading>
+      <p class="home-brake__statement" data-reveal data-reveal-delay="2">{h.brake.statement}</p>
       <div class="home-brake">
         <TranslationDiagram lang={lang} />
       </div>
@@ -171,7 +172,19 @@ const outerDots = [0, 1, 2, 3].map((i) => { const a = (i * Math.PI * 2) / 4 + 1.
 </BaseLayout>
 
 <style>
-  .home-brake { margin-top: clamp(40px, 5vw, 64px); }
+  .home-brake__statement {
+    margin: clamp(26px, 3.4vw, 40px) 0 0;
+    max-width: 26ch;
+    font-size: clamp(1.45rem, 2.5vw, 2.1rem);
+    font-weight: 700;
+    line-height: 1.16;
+    letter-spacing: -0.025em;
+    color: var(--ink-1, #10142c);
+    padding-left: clamp(16px, 2vw, 24px);
+    border-left: 3px solid transparent;
+    border-image: linear-gradient(180deg, #2f5cf0, #c02efd) 1;
+  }
+  .home-brake { margin-top: clamp(28px, 3.5vw, 44px); }
   .home-brake__cite { margin-top: 24px; }
 
   .home-approach { overflow: hidden; }

@@ -107,6 +107,7 @@ export const fr: Dict = {
   home: {
     hero: {
       eyebrow: 'RNOVA Therapeutics',
+      sticker: { lead: 'Réponse immunitaire innée :', punch: 'Lost in translation', note: 'jeu de mots assumé' },
       lede:
         'RNOVA Tx développe des thérapies antisens ciblées, conçues pour moduler SRSF3 et reprogrammer les réponses immunitaires innées dysfonctionnelles dans les maladies neurodégénératives.',
       states: ['Traduction réprimée', 'SRSF3 ciblée', 'Traduction rétablie'],
@@ -137,12 +138,13 @@ export const fr: Dict = {
       index: '02',
       kicker: 'Le frein traductionnel',
       title: 'Le message est là. La protéine, non.',
+      statement: 'SRSF3 agit comme un point de contrôle de l’immunité innée associé au ribosome.',
       intro:
         'Dans la microglie activée, les ARNm immunitaires innés les plus fortement induits peuvent atteindre le ribosome sans pour autant devenir des protéines. Les travaux publiés de l’équipe ont identifié la protéine de liaison à l’ARN SRSF3 à ce point de contrôle.',
       steps: [
-        { title: 'Les gènes immunitaires s’activent', text: 'Une stimulation immunitaire innée augmente fortement la transcription de certains gènes immunitaires.' },
-        { title: 'L’ARNm atteint le ribosome', text: 'Les transcrits sont exportés et s’associent aux ribosomes dans le cytoplasme.' },
-        { title: 'La traduction est freinée', text: 'Un groupe de transcrits immunitaires fortement induits n’est pas traduit en protéines.' },
+        { title: 'Les gènes immunitaires s’activent', text: 'Une stimulation immunitaire innée augmente fortement les transcrits de certains gènes immunitaires.' },
+        { title: 'L’initiation de la traduction est engagée', text: 'Les transcrits sont exportés et chargés sur les ribosomes dans le cytoplasme — l’initiation se fait.' },
+        { title: 'La traduction est arrêtée', text: 'Un groupe de transcrits immunitaires fortement induits n’est pas traduit en protéines.' },
         { title: 'SRSF3 au point de contrôle', text: 'La répression passe par la région 3′UTR des transcrits et fait intervenir la protéine SRSF3.' },
         { title: 'Lever le frein', text: 'La réduction de SRSF3 dans des systèmes expérimentaux a rétabli la synthèse de protéines immunitaires sélectionnées.' },
       ],
@@ -361,13 +363,13 @@ export const fr: Dict = {
       index: '07',
       title: 'Ce qui distingue cette approche',
       body:
-        'De nombreuses approches de la neuroinflammation visent à atténuer la signalisation inflammatoire. RNOVA Tx explore une idée complémentaire : rétablir les fonctions protectrices que perd la microglie chroniquement activée, en agissant sur la traduction des messages immunitaires.',
+        'Les traitements anti-inflammatoires et immunomodulateurs classiques ont été explorés, sans apporter jusqu’ici la protection attendue en clinique. Au fil de la maladie, les cellules immunitaires du cerveau comme la microglie perdent progressivement leurs fonctions immunitaires et développent des phénotypes toxiques inhabituels — ce qui suggère l’implication d’autres voies pathogéniques. RNOVA Tx part de ce constat : s’écarter du blocage ou de l’atténuation de l’inflammation pour chercher à rétablir les fonctions protectrices que ces cellules perdent, en agissant sur la traduction des messages immunitaires.',
       compare: [
         { label: 'Niveau d’action', a: 'Voies de signalisation, cytokines ou récepteurs', b: 'Traduction de l’ARN de transcrits immunitaires sélectionnés' },
-        { label: 'Objectif', a: 'Réduire l’activité inflammatoire', b: 'Rétablir une production fonctionnelle de protéines immunitaires' },
+        { label: 'Objectif', a: 'Bloquer ou atténuer la signalisation inflammatoire', b: 'Rétablir une production fonctionnelle de protéines immunitaires' },
         { label: 'Cellule cible', a: 'Souvent large', b: 'Conçue pour les cellules immunitaires innées' },
       ],
-      compareHeads: ['', 'Suppression globale', 'Approche RNOVA'],
+      compareHeads: ['', 'Anti-inflammatoire classique', 'Approche RNOVA'],
       disclaimer: 'Comparaison conceptuelle seulement. Aucune supériorité clinique n’est revendiquée.',
     },
   },

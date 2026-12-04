@@ -103,6 +103,7 @@ export const en = {
   home: {
     hero: {
       eyebrow: 'RNOVA Therapeutics',
+      sticker: { lead: 'Innate immune response:', punch: 'Lost in translation', note: 'pun intended' },
       lede:
         'RNOVA Tx is developing cell-targeted antisense therapeutics designed to modulate SRSF3 and reprogram dysfunctional innate immune responses in neurodegenerative disease.',
       states: ['Translation repressed', 'SRSF3 targeted', 'Translation restored'],
@@ -133,12 +134,13 @@ export const en = {
       index: '02',
       kicker: 'The translational brake',
       title: 'The message is there. The protein isn’t.',
+      statement: 'SRSF3 acts as a ribosome-bound innate immune checkpoint.',
       intro:
         'In activated microglia, the most highly induced innate immune mRNAs can reach the ribosome yet fail to become protein. The team’s published work identified the RNA-binding protein SRSF3 at this regulatory checkpoint.',
       steps: [
-        { title: 'Immune genes switch on', text: 'Innate immune challenge strongly increases transcription of selected immune genes.' },
-        { title: 'mRNA reaches the ribosome', text: 'The transcripts are exported and associate with ribosomes in the cytoplasm.' },
-        { title: 'Translation is held back', text: 'A cluster of highly upregulated immune transcripts is not translated into protein.' },
+        { title: 'Immune genes switch on', text: 'Innate immune challenge strongly increases transcripts of selected immune genes.' },
+        { title: 'Translation initiation is on', text: 'The transcripts are exported and loaded onto ribosomes in the cytoplasm — initiation proceeds.' },
+        { title: 'Translation is arrested', text: 'A cluster of highly upregulated immune transcripts is not translated into protein.' },
         { title: 'SRSF3 at the checkpoint', text: 'Repression acts through the transcripts’ 3′UTR and involves the RNA-binding protein SRSF3.' },
         { title: 'Release the brake', text: 'Reducing SRSF3 in experimental systems restored synthesis of selected immune proteins.' },
       ],
@@ -357,13 +359,13 @@ export const en = {
       index: '07',
       title: 'Why this approach is different',
       body:
-        'Many approaches to neuroinflammation aim to dampen inflammatory signalling. RNOVA Tx is exploring a complementary idea: restoring the protective functions that chronically activated microglia lose, by acting on how immune messages are translated.',
+        'Standard anti-inflammatory and immune-modulatory treatments have been explored in neurodegenerative disease, but have so far failed to provide the expected protection in the clinic. Over the course of disease, microglia gradually lose their immune functions and develop aberrant, toxic phenotypes — pointing to alternative pathogenic pathways. RNOVA Tx is working from that premise: a departure from blocking or attenuating inflammation, aiming instead to restore the protective functions these cells lose, by acting on how immune messages are translated.',
       compare: [
         { label: 'Level of action', a: 'Signalling pathways, cytokines or receptors', b: 'RNA translation of selected immune transcripts' },
-        { label: 'Goal', a: 'Reduce inflammatory activity', b: 'Restore functional immune protein output' },
+        { label: 'Goal', a: 'Block or attenuate inflammatory signalling', b: 'Restore functional immune protein output' },
         { label: 'Target cell', a: 'Often broad', b: 'Designed for innate immune cells' },
       ],
-      compareHeads: ['', 'Broad suppression', 'RNOVA approach'],
+      compareHeads: ['', 'Conventional anti-inflammatory', 'RNOVA approach'],
       disclaimer: 'Conceptual comparison only. No clinical superiority is claimed.',
     },
   },
